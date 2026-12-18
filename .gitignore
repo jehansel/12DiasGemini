@@ -16,9 +16,13 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# Variables de entorno
+# Variables de entorno y credenciales
 .env
 .env*
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
 
 # Sistema / IDE
 .DS_Store
